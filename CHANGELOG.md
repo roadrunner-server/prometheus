@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/prometheus/compare/v6.0.0...v6.0.1) (2026-12-29)
+## 6.0.1 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([3595d43](https://github.com/roadrunner-server/prometheus/commit/3595d437fc6c9e3ee09116af7c32978b85763699))
+- 📦 **Dependencies and tooling**: Update `github.com/prometheus/client_golang` to `v1.25.0`, `github.com/prometheus/common` to `v0.75.0`, `github.com/roadrunner-server/context` to `v1.4.0`, OpenTelemetry packages to `v1.48.0`, `go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp` to `v0.73.0`, the Go toolchain to `go1.27.5`, and add `release-please` automation.
